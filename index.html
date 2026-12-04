@@ -7,6 +7,18 @@
   <meta name="description" content="一封来自北极的圣诞祝福信，与一座电影级实时渲染的中文 3D 圣诞奇境：3D 极光穹顶、镜面冰湖、悬浮轨道画廊、冰晶许愿亭、极地列车与 12 种摄像头手势互动。">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <title>圣诞奇境 — 致你的圣诞来信</title>
+  <style>
+    /* 手机上也显示手势摄像头按钮：原样式在 900px 以下把整个摄像头面板隐藏了 */
+    @media (max-width: 900px) {
+      .bottom-rail-right {
+        display: flex !important;
+        position: fixed;
+        right: 12px;
+        bottom: 78px;
+        z-index: 31;
+      }
+    }
+  </style>
   <script type="module" crossorigin src="./assets/index-CdreE3Yk.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-CEf3epXv.css">
 </head>
